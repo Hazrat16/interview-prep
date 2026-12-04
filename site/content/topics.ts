@@ -59,7 +59,7 @@ export default defineTopics([
     label: 'Company Rounds',
     description: 'Questions from real interviews at specific companies.',
     icon: 'building',
-    guides: ['techzu'],
+    guides: ['techzu', 'mern-mock-interview'],
   },
   {
     slug: 'career',
